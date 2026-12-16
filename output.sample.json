@@ -1,0 +1,47 @@
+[
+  {
+    "keyword": "web scraping",
+    "query": "web scraping",
+    "modifier": null,
+    "suggestion": "web scraping in r",
+    "rank": 9,
+    "relevance": 556,
+    "suggestType": "QUERY",
+    "level": 1,
+    "source": "google",
+    "language": "en",
+    "country": "us",
+    "searchUrl": "https://www.google.com/search?q=web+scraping+in+r&hl=en&gl=us",
+    "scrapedAt": "2026-12-16T10:52:50+00:00"
+  },
+  {
+    "keyword": "web scraping",
+    "query": "web scraping",
+    "modifier": null,
+    "suggestion": "web scraping legality",
+    "rank": 10,
+    "relevance": 555,
+    "suggestType": "QUERY",
+    "level": 1,
+    "source": "google",
+    "language": "en",
+    "country": "us",
+    "searchUrl": "https://www.google.com/search?q=web+scraping+legality&hl=en&gl=us",
+    "scrapedAt": "2026-12-16T10:52:50+00:00"
+  },
+  {
+    "keyword": "web scraping",
+    "query": "web scraping",
+    "modifier": null,
+    "suggestion": "web scraping companies",
+    "rank": 11,
+    "relevance": 554,
+    "suggestType": "QUERY",
+    "level": 1,
+    "source": "google",
+    "language": "en",
+    "country": "us",
+    "searchUrl": "https://www.google.com/search?q=web+scraping+companies&hl=en&gl=us",
+    "scrapedAt": "2026-12-16T10:52:50+00:00"
+  }
+]

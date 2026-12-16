@@ -1,0 +1,17 @@
+{
+  "keywords": [
+    "web scraping",
+    "price tracker"
+  ],
+  "languages": [
+    "en"
+  ],
+  "countries": [
+    "us"
+  ],
+  "expandAlphabet": true,
+  "expandQuestions": true,
+  "depth": 1,
+  "maxSuggestionsPerKeyword": 200,
+  "maxResults": 400
+}
