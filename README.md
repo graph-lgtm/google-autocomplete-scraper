@@ -116,6 +116,8 @@ One row per suggestion. Fields in the sample: `country`, `keyword`, `language`, 
 
 [`output.sample.json`](output.sample.json) holds a few real rows from a recent run, with personal fields blanked and long texts shortened.
 
+**Full sample dataset:** [Google autocomplete suggestions for 100 software, AI and fintech seed keywords (December 2026)](https://huggingface.co/datasets/wferewrgg/google-autocomplete-commercial-keywords-2026-12) on Hugging Face: 14,866 suggestions for 100 seeds from one collection with this Actor, with the input in the dataset card.
+
 ## Run it on a schedule
 
 In Apify Console open the Actor, choose **Schedules**, pick the interval and save the input. Add a webhook or an integration (Slack, email, Google Sheets, Make, Zapier, n8n) under **Integrations** to get the new rows where you work. The [Apify integrations docs](https://docs.apify.com/platform/integrations) list the options.
